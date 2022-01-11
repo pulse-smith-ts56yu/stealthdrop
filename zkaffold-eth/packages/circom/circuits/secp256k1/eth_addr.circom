@@ -1,3 +1,5 @@
+pragma circom 2.0.2;
+
 include "./zk-identity/eth.circom";
 include "./ecdsa.circom";
 
@@ -23,5 +25,3 @@ template PrivKeyToAddr(n, k) {
 
     addr <== pubToAddr.address;
 }
-
-component main = PrivKeyToAddr(86, 3);

@@ -1,3 +1,5 @@
+pragma circom 2.0.2;
+
 function get_g_pow_stride10_table(n, k, exp) {
     assert(n == 86 && k == 3);
     assert(exp >= 1 && exp <= 264);
